@@ -1,0 +1,40 @@
+{
+  "name": "agent-task-planner",
+  "version": "0.1.0",
+  "description": "Convert a user request and repository scan into an executable agent checklist.",
+  "type": "module",
+  "bin": {
+    "agent-task-planner": "./bin/agent-task-planner.js"
+  },
+  "scripts": {
+    "check": "node --check bin/agent-task-planner.js && node --check src/cli.mjs && node --test tests/*.test.mjs",
+    "test": "npm run check"
+  },
+  "keywords": [
+    "ai-agent",
+    "codex",
+    "cursor",
+    "claude",
+    "mcp"
+  ],
+  "author": "wang5333",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wang5333/agent-task-planner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wang5333/agent-task-planner/issues"
+  },
+  "homepage": "https://github.com/wang5333/agent-task-planner#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ]
+}
